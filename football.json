@@ -1,5 +1,5 @@
 {
- "data_version": 2,
+ "data_version": 3,
  "leagues": [
   {
    "name": "الدوري الإنجليزي",
@@ -332,7 +332,8 @@
        "value": 180000,
        "salary": 15300
       }
-     ]
+     ],
+     "reputation": 97
     },
     {
      "id": "barcelona",
@@ -381,7 +382,8 @@
        "value": 15000,
        "salary": 1275
       }
-     ]
+     ],
+     "reputation": 96
     },
     {
      "id": "atletico-madrid",
@@ -406,7 +408,8 @@
        "value": 110000,
        "salary": 9350
       }
-     ]
+     ],
+     "reputation": 91
     },
     {
      "id": "athletic-bilbao",
@@ -431,7 +434,8 @@
        "value": 80000,
        "salary": 6800
       }
-     ]
+     ],
+     "reputation": 87
     },
     {
      "id": "real-sociedad",
@@ -456,7 +460,8 @@
        "value": 40000,
        "salary": 3400
       }
-     ]
+     ],
+     "reputation": 86
     },
     {
      "id": "villarreal",
@@ -481,7 +486,8 @@
        "value": 20000,
        "salary": 1700
       }
-     ]
+     ],
+     "reputation": 86
     },
     {
      "id": "real-betis",
@@ -506,7 +512,8 @@
        "value": 25000,
        "salary": 2125
       }
-     ]
+     ],
+     "reputation": 85
     },
     {
      "id": "sevilla",
@@ -530,6 +537,463 @@
        "rating": 83,
        "value": 30000,
        "salary": 2550
+      }
+     ],
+     "reputation": 84
+    },
+    {
+     "id": "celta-vigo",
+     "name": "سيلتا فيغو",
+     "name_en": "Celta Vigo",
+     "strength": 80,
+     "budget": 65000,
+     "stadium": "بالايدوس",
+     "capacity": 24870,
+     "color1": "#8AC3EE",
+     "color2": "#FFFFFF",
+     "reputation": 80,
+     "players": [
+      {
+       "id": "iago-aspas",
+       "name": "ياغو أسباس",
+       "name_en": "Iago Aspas",
+       "pos": "هجوم",
+       "age": 39,
+       "nat": "إسبانيا",
+       "shirt": 10,
+       "rating": 81,
+       "value": 6000,
+       "salary": 510
+      },
+      {
+       "id": "borja-iglesias",
+       "name": "بورخا إغليسياس",
+       "name_en": "Borja Iglesias",
+       "pos": "هجوم",
+       "age": 33,
+       "nat": "إسبانيا",
+       "shirt": 7,
+       "rating": 79,
+       "value": 12000,
+       "salary": 1020
+      }
+     ]
+    },
+    {
+     "id": "valencia",
+     "name": "فالنسيا",
+     "name_en": "Valencia CF",
+     "strength": 79,
+     "budget": 70000,
+     "stadium": "ميستايا",
+     "capacity": 49430,
+     "color1": "#FFFFFF",
+     "color2": "#F5A300",
+     "reputation": 82,
+     "players": [
+      {
+       "id": "hugo-duro",
+       "name": "هوغو دورو",
+       "name_en": "Hugo Duro",
+       "pos": "هجوم",
+       "age": 27,
+       "nat": "إسبانيا",
+       "shirt": 9,
+       "rating": 80,
+       "value": 25000,
+       "salary": 2125
+      },
+      {
+       "id": "javi-guerra",
+       "name": "خافي غيرا",
+       "name_en": "Javi Guerra",
+       "pos": "وسط",
+       "age": 23,
+       "nat": "إسبانيا",
+       "shirt": 8,
+       "rating": 80,
+       "value": 30000,
+       "salary": 2550
+      }
+     ]
+    },
+    {
+     "id": "osasuna",
+     "name": "أوساسونا",
+     "name_en": "CA Osasuna",
+     "strength": 79,
+     "budget": 55000,
+     "stadium": "إل سادار",
+     "capacity": 23576,
+     "color1": "#D00027",
+     "color2": "#0A1E3C",
+     "reputation": 78,
+     "players": [
+      {
+       "id": "ante-budimir",
+       "name": "أنتي بوديمير",
+       "name_en": "Ante Budimir",
+       "pos": "هجوم",
+       "age": 34,
+       "nat": "كرواتيا",
+       "shirt": 17,
+       "rating": 81,
+       "value": 12000,
+       "salary": 1020
+      },
+      {
+       "id": "aimar-oroz",
+       "name": "أيمار أوروز",
+       "name_en": "Aimar Oroz",
+       "pos": "وسط",
+       "age": 24,
+       "nat": "إسبانيا",
+       "shirt": 10,
+       "rating": 79,
+       "value": 25000,
+       "salary": 2125
+      }
+     ]
+    },
+    {
+     "id": "rayo-vallecano",
+     "name": "رايو فايكانو",
+     "name_en": "Rayo Vallecano",
+     "strength": 79,
+     "budget": 50000,
+     "stadium": "فايكاس",
+     "capacity": 14708,
+     "color1": "#FFFFFF",
+     "color2": "#E53012",
+     "reputation": 77,
+     "players": [
+      {
+       "id": "isi-palazon",
+       "name": "إيسي بالازون",
+       "name_en": "Isi Palazon",
+       "pos": "هجوم",
+       "age": 31,
+       "nat": "إسبانيا",
+       "shirt": 7,
+       "rating": 80,
+       "value": 15000,
+       "salary": 1275
+      },
+      {
+       "id": "jorge-de-frutos",
+       "name": "خورخي دي فروتوس",
+       "name_en": "Jorge de Frutos",
+       "pos": "هجوم",
+       "age": 29,
+       "nat": "إسبانيا",
+       "shirt": 19,
+       "rating": 79,
+       "value": 18000,
+       "salary": 1530
+      }
+     ]
+    },
+    {
+     "id": "espanyol",
+     "name": "إسبانيول",
+     "name_en": "RCD Espanyol",
+     "strength": 78,
+     "budget": 55000,
+     "stadium": "آر سي دي إي",
+     "capacity": 40500,
+     "color1": "#007FC8",
+     "color2": "#FFFFFF",
+     "reputation": 78,
+     "players": [
+      {
+       "id": "javi-puado",
+       "name": "خافي بوادو",
+       "name_en": "Javi Puado",
+       "pos": "هجوم",
+       "age": 28,
+       "nat": "إسبانيا",
+       "shirt": 7,
+       "rating": 79,
+       "value": 18000,
+       "salary": 1530
+      },
+      {
+       "id": "pol-lozano",
+       "name": "بول لوزانو",
+       "name_en": "Pol Lozano",
+       "pos": "وسط",
+       "age": 26,
+       "nat": "إسبانيا",
+       "shirt": 10,
+       "rating": 77,
+       "value": 10000,
+       "salary": 850
+      }
+     ]
+    },
+    {
+     "id": "getafe",
+     "name": "خيتافي",
+     "name_en": "Getafe CF",
+     "strength": 78,
+     "budget": 50000,
+     "stadium": "كوليسيوم",
+     "capacity": 16800,
+     "color1": "#005999",
+     "color2": "#FFFFFF",
+     "reputation": 76,
+     "players": [
+      {
+       "id": "borja-mayoral",
+       "name": "بورخا مايورال",
+       "name_en": "Borja Mayoral",
+       "pos": "هجوم",
+       "age": 29,
+       "nat": "إسبانيا",
+       "shirt": 9,
+       "rating": 80,
+       "value": 20000,
+       "salary": 1700
+      },
+      {
+       "id": "mauro-arambarri",
+       "name": "ماورو أرامباري",
+       "name_en": "Mauro Arambarri",
+       "pos": "وسط",
+       "age": 30,
+       "nat": "أوروغواي",
+       "shirt": 18,
+       "rating": 78,
+       "value": 12000,
+       "salary": 1020
+      }
+     ]
+    },
+    {
+     "id": "alaves",
+     "name": "ديبورتيفو ألافيس",
+     "name_en": "Deportivo Alaves",
+     "strength": 76,
+     "budget": 40000,
+     "stadium": "مينديزوروزا",
+     "capacity": 19840,
+     "color1": "#005BAC",
+     "color2": "#FFFFFF",
+     "reputation": 74,
+     "players": [
+      {
+       "id": "carlos-vicente",
+       "name": "كارلوس فيسينتي",
+       "name_en": "Carlos Vicente",
+       "pos": "هجوم",
+       "age": 27,
+       "nat": "إسبانيا",
+       "shirt": 7,
+       "rating": 78,
+       "value": 15000,
+       "salary": 1275
+      },
+      {
+       "id": "antonio-sivera",
+       "name": "أنطونيو سيفيرا",
+       "name_en": "Antonio Sivera",
+       "pos": "حارس",
+       "age": 29,
+       "nat": "إسبانيا",
+       "shirt": 1,
+       "rating": 78,
+       "value": 8000,
+       "salary": 680
+      }
+     ]
+    },
+    {
+     "id": "elche",
+     "name": "إلتشي",
+     "name_en": "Elche CF",
+     "strength": 75,
+     "budget": 38000,
+     "stadium": "مانويل مارتينيز فاليرو",
+     "capacity": 31388,
+     "color1": "#FFFFFF",
+     "color2": "#00954C",
+     "reputation": 73,
+     "players": [
+      {
+       "id": "josan",
+       "name": "خوسان",
+       "name_en": "Josan",
+       "pos": "وسط",
+       "age": 36,
+       "nat": "إسبانيا",
+       "shirt": 17,
+       "rating": 75,
+       "value": 3000,
+       "salary": 255
+      },
+      {
+       "id": "pedro-bigas",
+       "name": "بيدرو بيغاس",
+       "name_en": "Pedro Bigas",
+       "pos": "دفاع",
+       "age": 36,
+       "nat": "إسبانيا",
+       "shirt": 6,
+       "rating": 75,
+       "value": 2500,
+       "salary": 212
+      }
+     ]
+    },
+    {
+     "id": "levante",
+     "name": "ليفانتي",
+     "name_en": "Levante UD",
+     "strength": 75,
+     "budget": 38000,
+     "stadium": "سيوتات دي فالنسيا",
+     "capacity": 26354,
+     "color1": "#005BAC",
+     "color2": "#A6192E",
+     "reputation": 73,
+     "players": [
+      {
+       "id": "carlos-alvarez",
+       "name": "كارلوس ألفاريز",
+       "name_en": "Carlos Alvarez",
+       "pos": "وسط",
+       "age": 22,
+       "nat": "إسبانيا",
+       "shirt": 24,
+       "rating": 78,
+       "value": 20000,
+       "salary": 1700
+      },
+      {
+       "id": "ivan-romero",
+       "name": "إيفان روميرو",
+       "name_en": "Ivan Romero",
+       "pos": "هجوم",
+       "age": 25,
+       "nat": "إسبانيا",
+       "shirt": 9,
+       "rating": 76,
+       "value": 10000,
+       "salary": 850
+      }
+     ]
+    },
+    {
+     "id": "deportivo-la-coruna",
+     "name": "ديبورتيفو لا كورونيا",
+     "name_en": "Deportivo La Coruna",
+     "strength": 74,
+     "budget": 35000,
+     "stadium": "ريازور",
+     "capacity": 32490,
+     "color1": "#005BAC",
+     "color2": "#FFFFFF",
+     "reputation": 75,
+     "players": [
+      {
+       "id": "yeremay-hernandez",
+       "name": "يريماي هيرنانديز",
+       "name_en": "Yeremay Hernandez",
+       "pos": "هجوم",
+       "age": 23,
+       "nat": "إسبانيا",
+       "shirt": 10,
+       "rating": 79,
+       "value": 25000,
+       "salary": 2125
+      },
+      {
+       "id": "david-mella",
+       "name": "دافيد ميّا",
+       "name_en": "David Mella",
+       "pos": "هجوم",
+       "age": 21,
+       "nat": "إسبانيا",
+       "shirt": 17,
+       "rating": 76,
+       "value": 12000,
+       "salary": 1020
+      }
+     ]
+    },
+    {
+     "id": "racing-santander",
+     "name": "راسينغ سانتاندير",
+     "name_en": "Racing Santander",
+     "strength": 74,
+     "budget": 33000,
+     "stadium": "إل ساردينيرو",
+     "capacity": 22222,
+     "color1": "#00954C",
+     "color2": "#FFFFFF",
+     "reputation": 73,
+     "players": [
+      {
+       "id": "inigo-vicente",
+       "name": "إينيغو فيسينتي",
+       "name_en": "Inigo Vicente",
+       "pos": "هجوم",
+       "age": 28,
+       "nat": "إسبانيا",
+       "shirt": 10,
+       "rating": 78,
+       "value": 12000,
+       "salary": 1020
+      },
+      {
+       "id": "andres-martin",
+       "name": "أندريس مارتين",
+       "name_en": "Andres Martin",
+       "pos": "هجوم",
+       "age": 26,
+       "nat": "إسبانيا",
+       "shirt": 11,
+       "rating": 77,
+       "value": 10000,
+       "salary": 850
+      }
+     ]
+    },
+    {
+     "id": "malaga",
+     "name": "مالقة",
+     "name_en": "Malaga CF",
+     "strength": 73,
+     "budget": 32000,
+     "stadium": "لا روزاليدا",
+     "capacity": 30044,
+     "color1": "#5DADE2",
+     "color2": "#FFFFFF",
+     "reputation": 74,
+     "players": [
+      {
+       "id": "david-larrubia",
+       "name": "دافيد لاروبيا",
+       "name_en": "David Larrubia",
+       "pos": "وسط",
+       "age": 24,
+       "nat": "إسبانيا",
+       "shirt": 10,
+       "rating": 76,
+       "value": 10000,
+       "salary": 850
+      },
+      {
+       "id": "alfonso-herrero",
+       "name": "ألفونسو هيريرو",
+       "name_en": "Alfonso Herrero",
+       "pos": "حارس",
+       "age": 32,
+       "nat": "إسبانيا",
+       "shirt": 1,
+       "rating": 76,
+       "value": 5000,
+       "salary": 425
       }
      ]
     }
