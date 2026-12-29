@@ -1,5 +1,5 @@
 {
- "data_version": 4,
+ "data_version": 5,
  "leagues": [
   {
    "name": "الدوري الإنجليزي",
@@ -25,7 +25,7 @@
        "age": 25,
        "nat": "النرويج",
        "shirt": 9,
-       "rating": 93,
+       "rating": 92,
        "value": 180000,
        "salary": 15300
       },
@@ -37,7 +37,7 @@
        "age": 25,
        "nat": "إنجلترا",
        "shirt": 47,
-       "rating": 88,
+       "rating": 87,
        "value": 130000,
        "salary": 11050
       },
@@ -49,7 +49,7 @@
        "age": 29,
        "nat": "إسبانيا",
        "shirt": 16,
-       "rating": 91,
+       "rating": 90,
        "value": 110000,
        "salary": 9350
       }
@@ -82,12 +82,12 @@
       {
        "id": "martin-odegaard",
        "name": "مارتن أوديغارد",
-       "name_en": "Martin Odegaard",
+       "name_en": "Martin Ødegaard",
        "pos": "وسط",
        "age": 27,
        "nat": "النرويج",
        "shirt": 8,
-       "rating": 89,
+       "rating": 88,
        "value": 110000,
        "salary": 9350
       },
@@ -125,7 +125,7 @@
        "age": 33,
        "nat": "مصر",
        "shirt": 11,
-       "rating": 91,
+       "rating": 89,
        "value": 50000,
        "salary": 4250
       },
@@ -144,12 +144,12 @@
       {
        "id": "alisson-becker",
        "name": "أليسون بيكر",
-       "name_en": "Alisson Becker",
+       "name_en": "Alisson",
        "pos": "حارس",
        "age": 33,
        "nat": "البرازيل",
        "shirt": 1,
-       "rating": 90,
+       "rating": 89,
        "value": 30000,
        "salary": 2550
       }
@@ -201,7 +201,7 @@
        "age": 31,
        "nat": "البرتغال",
        "shirt": 8,
-       "rating": 88,
+       "rating": 89,
        "value": 60000,
        "salary": 5100
       }
@@ -221,8 +221,8 @@
      "players": [
       {
        "id": "son-heung-min",
-       "name": "سون هيونغ مين",
-       "name_en": "Son Heung-min",
+       "name": "هيونغ مين سون",
+       "name_en": "Heung-min Son",
        "pos": "هجوم",
        "age": 33,
        "nat": "كوريا الجنوبية",
@@ -253,7 +253,7 @@
        "age": 26,
        "nat": "السويد",
        "shirt": 14,
-       "rating": 89,
+       "rating": 88,
        "value": 120000,
        "salary": 10200
       }
@@ -302,7 +302,7 @@
        "id": "kaoru-mitoma",
        "name": "كاورو ميتوما",
        "name_en": "Kaoru Mitoma",
-       "pos": "هجوم",
+       "pos": "وسط",
        "age": 29,
        "nat": "اليابان",
        "shirt": 22,
@@ -318,7 +318,7 @@
        "age": 36,
        "nat": "إنجلترا",
        "shirt": 18,
-       "rating": 78,
+       "rating": 80,
        "value": 8000,
        "salary": 680
       }
@@ -338,7 +338,7 @@
      "players": [
       {
        "id": "jean-philippe-mateta",
-       "name": "جان فيليب ماتيتا",
+       "name": "جان-فيليب ماتيتا",
        "name_en": "Jean-Philippe Mateta",
        "pos": "هجوم",
        "age": 29,
@@ -376,13 +376,13 @@
      "players": [
       {
        "id": "morgan-gibbs-white",
-       "name": "مورغان غيبس وايت",
+       "name": "مورغان غيبس-وايت",
        "name_en": "Morgan Gibbs-White",
        "pos": "وسط",
        "age": 26,
        "nat": "إنجلترا",
        "shirt": 10,
-       "rating": 84,
+       "rating": 85,
        "value": 70000,
        "salary": 5950
       },
@@ -394,7 +394,7 @@
        "age": 24,
        "nat": "إنجلترا",
        "shirt": 8,
-       "rating": 83,
+       "rating": 85,
        "value": 65000,
        "salary": 5525
       }
@@ -414,13 +414,13 @@
      "players": [
       {
        "id": "evanilson",
-       "name": "إيفانيلسون",
-       "name_en": "Evanilson",
+       "name": "فرانسيسكو إيفانيلسون",
+       "name_en": "Francisco Evanilson",
        "pos": "هجوم",
        "age": 27,
        "nat": "البرازيل",
        "shirt": 9,
-       "rating": 80,
+       "rating": 81,
        "value": 35000,
        "salary": 2975
       },
@@ -428,11 +428,11 @@
        "id": "justin-kluivert",
        "name": "جاستن كلويفرت",
        "name_en": "Justin Kluivert",
-       "pos": "هجوم",
+       "pos": "وسط",
        "age": 27,
        "nat": "هولندا",
        "shirt": 19,
-       "rating": 80,
+       "rating": 81,
        "value": 30000,
        "salary": 2550
       }
@@ -470,7 +470,7 @@
        "age": 26,
        "nat": "السنغال",
        "shirt": 10,
-       "rating": 82,
+       "rating": 83,
        "value": 45000,
        "salary": 3825
       }
@@ -496,7 +496,7 @@
        "age": 29,
        "nat": "ويلز",
        "shirt": 8,
-       "rating": 80,
+       "rating": 81,
        "value": 25000,
        "salary": 2125
       },
@@ -508,7 +508,7 @@
        "age": 30,
        "nat": "نيجيريا",
        "shirt": 17,
-       "rating": 79,
+       "rating": 81,
        "value": 22000,
        "salary": 1870
       }
@@ -534,7 +534,7 @@
        "age": 25,
        "nat": "البرازيل",
        "shirt": 9,
-       "rating": 80,
+       "rating": 82,
        "value": 30000,
        "salary": 2550
       },
@@ -546,7 +546,7 @@
        "age": 25,
        "nat": "ألمانيا",
        "shirt": 7,
-       "rating": 79,
+       "rating": 80,
        "value": 28000,
        "salary": 2380
       }
@@ -572,7 +572,7 @@
        "age": 34,
        "nat": "سويسرا",
        "shirt": 34,
-       "rating": 82,
+       "rating": 85,
        "value": 15000,
        "salary": 1275
       },
@@ -604,13 +604,13 @@
      "players": [
       {
        "id": "dominic-calvert-lewin",
-       "name": "دومينيك كالفيرت لوين",
+       "name": "دومينيك كالفيرت-لوين",
        "name_en": "Dominic Calvert-Lewin",
        "pos": "هجوم",
        "age": 29,
        "nat": "إنجلترا",
        "shirt": 9,
-       "rating": 79,
+       "rating": 80,
        "value": 20000,
        "salary": 1700
       },
@@ -622,7 +622,7 @@
        "age": 26,
        "nat": "ويلز",
        "shirt": 4,
-       "rating": 79,
+       "rating": 80,
        "value": 25000,
        "salary": 2125
       }
@@ -642,9 +642,9 @@
      "players": [
       {
        "id": "jaden-philogene",
-       "name": "جادن فيلوجين",
+       "name": "جايدن فيلوجين",
        "name_en": "Jaden Philogene",
-       "pos": "هجوم",
+       "pos": "وسط",
        "age": 24,
        "nat": "إنجلترا",
        "shirt": 23,
@@ -660,7 +660,7 @@
        "age": 27,
        "nat": "إنجلترا",
        "shirt": 3,
-       "rating": 76,
+       "rating": 77,
        "value": 15000,
        "salary": 1275
       }
@@ -698,7 +698,7 @@
        "age": 25,
        "nat": "إنجلترا",
        "shirt": 5,
-       "rating": 76,
+       "rating": 77,
        "value": 12000,
        "salary": 1020
       }
@@ -724,7 +724,7 @@
        "age": 30,
        "nat": "اسكتلندا",
        "shirt": 9,
-       "rating": 75,
+       "rating": 76,
        "value": 6000,
        "salary": 510
       },
@@ -736,7 +736,7 @@
        "age": 24,
        "nat": "إنجلترا",
        "shirt": 12,
-       "rating": 74,
+       "rating": 75,
        "value": 8000,
        "salary": 680
       }
@@ -763,24 +763,24 @@
       {
        "id": "kylian-mbappe",
        "name": "كيليان مبابي",
-       "name_en": "Kylian Mbappe",
+       "name_en": "Kylian Mbappé",
        "pos": "هجوم",
        "age": 27,
        "nat": "فرنسا",
        "shirt": 10,
-       "rating": 94,
+       "rating": 92,
        "value": 200000,
        "salary": 17000
       },
       {
        "id": "vinicius-junior",
        "name": "فينيسيوس جونيور",
-       "name_en": "Vinicius Junior",
+       "name_en": "Vinícius Júnior",
        "pos": "هجوم",
        "age": 25,
        "nat": "البرازيل",
        "shirt": 7,
-       "rating": 92,
+       "rating": 90,
        "value": 170000,
        "salary": 14450
       },
@@ -792,7 +792,7 @@
        "age": 22,
        "nat": "إنجلترا",
        "shirt": 5,
-       "rating": 92,
+       "rating": 91,
        "value": 180000,
        "salary": 15300
       }
@@ -818,7 +818,7 @@
        "age": 18,
        "nat": "إسبانيا",
        "shirt": 10,
-       "rating": 92,
+       "rating": 91,
        "value": 200000,
        "salary": 17000
       },
@@ -863,7 +863,7 @@
       {
        "id": "julian-alvarez",
        "name": "خوليان ألفاريز",
-       "name_en": "Julian Alvarez",
+       "name_en": "Julián Alvarez",
        "pos": "هجوم",
        "age": 25,
        "nat": "الأرجنتين",
@@ -920,7 +920,7 @@
        "age": 28,
        "nat": "إسبانيا",
        "shirt": 10,
-       "rating": 84,
+       "rating": 85,
        "value": 40000,
        "salary": 3400
       }
@@ -941,7 +941,7 @@
       {
        "id": "ayoze-perez",
        "name": "أيوزي بيريز",
-       "name_en": "Ayoze Perez",
+       "name_en": "Ayoze Pérez",
        "pos": "هجوم",
        "age": 32,
        "nat": "إسبانيا",
@@ -966,13 +966,13 @@
      "players": [
       {
        "id": "isco",
-       "name": "إيسكو",
-       "name_en": "Isco",
+       "name": "فرانسيسكو ألاركون (إيسكو)",
+       "name_en": "Francisco Alarcón",
        "pos": "وسط",
        "age": 33,
        "nat": "إسبانيا",
        "shirt": 22,
-       "rating": 84,
+       "rating": 85,
        "value": 25000,
        "salary": 2125
       }
@@ -993,7 +993,7 @@
       {
        "id": "dodi-lukebakio",
        "name": "دودي لوكيباكيو",
-       "name_en": "Dodi Lukebakio",
+       "name_en": "Dodi Lukébakio",
        "pos": "هجوم",
        "age": 28,
        "nat": "بلجيكا",
@@ -1025,7 +1025,7 @@
        "age": 39,
        "nat": "إسبانيا",
        "shirt": 10,
-       "rating": 81,
+       "rating": 82,
        "value": 6000,
        "salary": 510
       },
@@ -1037,7 +1037,7 @@
        "age": 33,
        "nat": "إسبانيا",
        "shirt": 7,
-       "rating": 79,
+       "rating": 81,
        "value": 12000,
        "salary": 1020
       }
@@ -1063,7 +1063,7 @@
        "age": 27,
        "nat": "إسبانيا",
        "shirt": 9,
-       "rating": 80,
+       "rating": 79,
        "value": 25000,
        "salary": 2125
       },
@@ -1075,7 +1075,7 @@
        "age": 23,
        "nat": "إسبانيا",
        "shirt": 8,
-       "rating": 80,
+       "rating": 79,
        "value": 30000,
        "salary": 2550
       }
@@ -1101,7 +1101,7 @@
        "age": 34,
        "nat": "كرواتيا",
        "shirt": 17,
-       "rating": 81,
+       "rating": 83,
        "value": 12000,
        "salary": 1020
       },
@@ -1134,7 +1134,7 @@
       {
        "id": "isi-palazon",
        "name": "إيسي بالازون",
-       "name_en": "Isi Palazon",
+       "name_en": "Isi Palazón",
        "pos": "هجوم",
        "age": 31,
        "nat": "إسبانيا",
@@ -1151,7 +1151,7 @@
        "age": 29,
        "nat": "إسبانيا",
        "shirt": 19,
-       "rating": 79,
+       "rating": 81,
        "value": 18000,
        "salary": 1530
       }
@@ -1173,7 +1173,7 @@
        "id": "javi-puado",
        "name": "خافي بوادو",
        "name_en": "Javi Puado",
-       "pos": "هجوم",
+       "pos": "وسط",
        "age": 28,
        "nat": "إسبانيا",
        "shirt": 7,
@@ -1215,7 +1215,7 @@
        "age": 29,
        "nat": "إسبانيا",
        "shirt": 9,
-       "rating": 80,
+       "rating": 79,
        "value": 20000,
        "salary": 1700
       },
@@ -1285,8 +1285,8 @@
      "players": [
       {
        "id": "josan",
-       "name": "خوسان",
-       "name_en": "Josan",
+       "name": "خوسان بوماريس",
+       "name_en": "Josan Pomares",
        "pos": "وسط",
        "age": 36,
        "nat": "إسبانيا",
@@ -1303,7 +1303,7 @@
        "age": 36,
        "nat": "إسبانيا",
        "shirt": 6,
-       "rating": 75,
+       "rating": 76,
        "value": 2500,
        "salary": 212
       }
@@ -1336,7 +1336,7 @@
       {
        "id": "ivan-romero",
        "name": "إيفان روميرو",
-       "name_en": "Ivan Romero",
+       "name_en": "Iván Romero",
        "pos": "هجوم",
        "age": 25,
        "nat": "إسبانيا",
@@ -1361,8 +1361,8 @@
      "players": [
       {
        "id": "yeremay-hernandez",
-       "name": "يريماي هيرنانديز",
-       "name_en": "Yeremay Hernandez",
+       "name": "ييريماي هيرنانديز",
+       "name_en": "Yeremay Hernández",
        "pos": "هجوم",
        "age": 23,
        "nat": "إسبانيا",
@@ -1379,7 +1379,7 @@
        "age": 21,
        "nat": "إسبانيا",
        "shirt": 17,
-       "rating": 76,
+       "rating": 75,
        "value": 12000,
        "salary": 1020
       }
@@ -1400,24 +1400,24 @@
       {
        "id": "inigo-vicente",
        "name": "إينيغو فيسينتي",
-       "name_en": "Inigo Vicente",
+       "name_en": "Iñigo Vicente",
        "pos": "هجوم",
        "age": 28,
        "nat": "إسبانيا",
        "shirt": 10,
-       "rating": 78,
+       "rating": 79,
        "value": 12000,
        "salary": 1020
       },
       {
        "id": "andres-martin",
        "name": "أندريس مارتين",
-       "name_en": "Andres Martin",
+       "name_en": "Andrés Martín",
        "pos": "هجوم",
        "age": 26,
        "nat": "إسبانيا",
        "shirt": 11,
-       "rating": 77,
+       "rating": 78,
        "value": 10000,
        "salary": 850
       }
@@ -1439,11 +1439,11 @@
        "id": "david-larrubia",
        "name": "دافيد لاروبيا",
        "name_en": "David Larrubia",
-       "pos": "وسط",
+       "pos": "هجوم",
        "age": 24,
        "nat": "إسبانيا",
        "shirt": 10,
-       "rating": 76,
+       "rating": 77,
        "value": 10000,
        "salary": 850
       },
@@ -1482,19 +1482,19 @@
       {
        "id": "lautaro-martinez",
        "name": "لاوتارو مارتينيز",
-       "name_en": "Lautaro Martinez",
+       "name_en": "Lautaro Martínez",
        "pos": "هجوم",
        "age": 28,
        "nat": "الأرجنتين",
        "shirt": 10,
-       "rating": 90,
+       "rating": 89,
        "value": 110000,
        "salary": 9350
       },
       {
        "id": "nicolo-barella",
        "name": "نيكولو باريلا",
-       "name_en": "Nicolo Barella",
+       "name_en": "Nicolò Barella",
        "pos": "وسط",
        "age": 28,
        "nat": "إيطاليا",
@@ -1525,7 +1525,7 @@
        "age": 24,
        "nat": "جورجيا",
        "shirt": 7,
-       "rating": 88,
+       "rating": 89,
        "value": 90000,
        "salary": 7650
       }
@@ -1571,13 +1571,13 @@
      "players": [
       {
        "id": "rafael-leao",
-       "name": "رافائيل لياو",
-       "name_en": "Rafael Leao",
+       "name": "رافا لياو",
+       "name_en": "Rafael Leão",
        "pos": "هجوم",
        "age": 26,
        "nat": "البرتغال",
        "shirt": 10,
-       "rating": 88,
+       "rating": 87,
        "value": 90000,
        "salary": 7650
       }
@@ -1603,7 +1603,7 @@
        "age": 28,
        "nat": "نيجيريا",
        "shirt": 11,
-       "rating": 86,
+       "rating": 85,
        "value": 60000,
        "salary": 5100
       }
@@ -1655,7 +1655,7 @@
        "age": 30,
        "nat": "إيطاليا",
        "shirt": 10,
-       "rating": 83,
+       "rating": 84,
        "value": 30000,
        "salary": 2550
       }
@@ -1708,7 +1708,7 @@
        "age": 22,
        "nat": "الأرجنتين",
        "shirt": 10,
-       "rating": 83,
+       "rating": 86,
        "value": 70000,
        "salary": 5950
       },
@@ -1758,7 +1758,7 @@
        "age": 29,
        "nat": "آيسلندا",
        "shirt": 10,
-       "rating": 81,
+       "rating": 80,
        "value": 30000,
        "salary": 2550
       }
@@ -1779,7 +1779,7 @@
       {
        "id": "nikola-vlasic",
        "name": "نيكولا فلاشيتش",
-       "name_en": "Nikola Vlasic",
+       "name_en": "Nikola Vlašić",
        "pos": "وسط",
        "age": 29,
        "nat": "كرواتيا",
@@ -1791,7 +1791,7 @@
       {
        "id": "che-adams",
        "name": "تشي آدامز",
-       "name_en": "Che Adams",
+       "name_en": "Ché Adams",
        "pos": "هجوم",
        "age": 30,
        "nat": "اسكتلندا",
@@ -1834,7 +1834,7 @@
        "age": 24,
        "nat": "إيطاليا",
        "shirt": 29,
-       "rating": 77,
+       "rating": 76,
        "value": 15000,
        "salary": 1275
       }
@@ -1860,7 +1860,7 @@
        "age": 25,
        "nat": "الأرجنتين",
        "shirt": 9,
-       "rating": 78,
+       "rating": 77,
        "value": 20000,
        "salary": 1700
       },
@@ -1872,7 +1872,7 @@
        "age": 24,
        "nat": "اليابان",
        "shirt": 31,
-       "rating": 78,
+       "rating": 80,
        "value": 18000,
        "salary": 1530
       }
@@ -1910,7 +1910,7 @@
        "age": 28,
        "nat": "إنجلترا",
        "shirt": 9,
-       "rating": 77,
+       "rating": 78,
        "value": 12000,
        "salary": 1020
       }
@@ -1948,7 +1948,7 @@
        "age": 24,
        "nat": "إيطاليا",
        "shirt": 94,
-       "rating": 77,
+       "rating": 78,
        "value": 18000,
        "salary": 1530
       }
@@ -1974,19 +1974,19 @@
        "age": 32,
        "nat": "إيطاليا",
        "shirt": 10,
-       "rating": 80,
+       "rating": 81,
        "value": 10000,
        "salary": 850
       },
       {
        "id": "armand-lauriente",
-       "name": "أرمان لورينتي",
-       "name_en": "Armand Lauriente",
+       "name": "أرمان لورينتيه",
+       "name_en": "Armand Laurienté",
        "pos": "هجوم",
        "age": 28,
        "nat": "فرنسا",
        "shirt": 45,
-       "rating": 79,
+       "rating": 80,
        "value": 22000,
        "salary": 1870
       }
@@ -2012,7 +2012,7 @@
        "age": 25,
        "nat": "الأرجنتين",
        "shirt": 50,
-       "rating": 76,
+       "rating": 75,
        "value": 12000,
        "salary": 1020
       },
@@ -2044,13 +2044,13 @@
      "players": [
       {
        "id": "keita-balde",
-       "name": "كيتا بالدي",
-       "name_en": "Keita Balde",
+       "name": "كيتا بالدي-دياو",
+       "name_en": "Keita Baldé-Diao",
        "pos": "هجوم",
        "age": 31,
        "nat": "السنغال",
        "shirt": 17,
-       "rating": 77,
+       "rating": 75,
        "value": 6000,
        "salary": 510
       },
@@ -2082,13 +2082,13 @@
      "players": [
       {
        "id": "gianluca-busio",
-       "name": "جانلوكا بوزيو",
+       "name": "جانلوكا بوسيو",
        "name_en": "Gianluca Busio",
        "pos": "وسط",
        "age": 24,
        "nat": "أمريكا",
        "shirt": 6,
-       "rating": 76,
+       "rating": 77,
        "value": 12000,
        "salary": 1020
       },
@@ -2100,7 +2100,7 @@
        "age": 26,
        "nat": "إيطاليا",
        "shirt": 9,
-       "rating": 74,
+       "rating": 75,
        "value": 5000,
        "salary": 425
       }
@@ -2126,7 +2126,7 @@
        "age": 23,
        "nat": "جورجيا",
        "shirt": 17,
-       "rating": 75,
+       "rating": 76,
        "value": 8000,
        "salary": 680
       },
@@ -2138,7 +2138,7 @@
        "age": 25,
        "nat": "إيطاليا",
        "shirt": 30,
-       "rating": 73,
+       "rating": 74,
        "value": 4000,
        "salary": 340
       }
@@ -2170,7 +2170,7 @@
        "age": 32,
        "nat": "إنجلترا",
        "shirt": 9,
-       "rating": 93,
+       "rating": 92,
        "value": 90000,
        "salary": 7650
       },
@@ -2220,7 +2220,7 @@
        "age": 22,
        "nat": "ألمانيا",
        "shirt": 10,
-       "rating": 90,
+       "rating": 89,
        "value": 140000,
        "salary": 11900
       }
@@ -2266,13 +2266,13 @@
      "players": [
       {
        "id": "benjamin-sesko",
-       "name": "بنيامين سيسكو",
-       "name_en": "Benjamin Sesko",
+       "name": "بنيامين شيشكو",
+       "name_en": "Benjamin Šeško",
        "pos": "هجوم",
        "age": 22,
        "nat": "سلوفينيا",
        "shirt": 30,
-       "rating": 85,
+       "rating": 84,
        "value": 80000,
        "salary": 6800
       }
@@ -2324,7 +2324,7 @@
        "age": 26,
        "nat": "مصر",
        "shirt": 7,
-       "rating": 86,
+       "rating": 85,
        "value": 70000,
        "salary": 5950
       }
@@ -2389,7 +2389,7 @@
        "age": 21,
        "nat": "سويسرا",
        "shirt": 44,
-       "rating": 78,
+       "rating": 80,
        "value": 35000,
        "salary": 2975
       }
@@ -2410,12 +2410,12 @@
       {
        "id": "andrej-kramaric",
        "name": "أندريه كراماريتش",
-       "name_en": "Andrej Kramaric",
+       "name_en": "Andrej Kramarić",
        "pos": "هجوم",
        "age": 35,
        "nat": "كرواتيا",
        "shirt": 27,
-       "rating": 80,
+       "rating": 82,
        "value": 6000,
        "salary": 510
       },
@@ -2491,7 +2491,7 @@
        "age": 28,
        "nat": "هولندا",
        "shirt": 5,
-       "rating": 79,
+       "rating": 80,
        "value": 25000,
        "salary": 2125
       },
@@ -2529,7 +2529,7 @@
        "age": 26,
        "nat": "النمسا",
        "shirt": 20,
-       "rating": 79,
+       "rating": 80,
        "value": 20000,
        "salary": 1700
       },
@@ -2541,7 +2541,7 @@
        "age": 30,
        "nat": "الدنمارك",
        "shirt": 6,
-       "rating": 78,
+       "rating": 79,
        "value": 15000,
        "salary": 1275
       }
@@ -2600,24 +2600,24 @@
       {
        "id": "luka-vuskovic",
        "name": "لوكا فوسكوفيتش",
-       "name_en": "Luka Vuskovic",
+       "name_en": "Luka Vušković",
        "pos": "دفاع",
        "age": 19,
        "nat": "كرواتيا",
        "shirt": 44,
-       "rating": 78,
+       "rating": 81,
        "value": 40000,
        "salary": 3400
       },
       {
        "id": "ransford-yeboah-konigsdorffer",
-       "name": "رانسفورد كونيغسدورفر",
+       "name": "رانسفورد-يبواه كونيغسدورفر",
        "name_en": "Ransford-Yeboah Königsdörffer",
        "pos": "هجوم",
        "age": 25,
        "nat": "غانا",
        "shirt": 11,
-       "rating": 76,
+       "rating": 75,
        "value": 12000,
        "salary": 1020
       }
@@ -2650,12 +2650,12 @@
       {
        "id": "kristijan-jakic",
        "name": "كريستيان ياكيتش",
-       "name_en": "Kristijan Jakic",
+       "name_en": "Kristijan Jakić",
        "pos": "وسط",
        "age": 29,
        "nat": "كرواتيا",
        "shirt": 17,
-       "rating": 76,
+       "rating": 77,
        "value": 10000,
        "salary": 850
       }
@@ -2715,7 +2715,7 @@
        "id": "filip-bilbija",
        "name": "فيليب بيلبيا",
        "name_en": "Filip Bilbija",
-       "pos": "هجوم",
+       "pos": "وسط",
        "age": 26,
        "nat": "ألمانيا",
        "shirt": 9,
@@ -2796,12 +2796,12 @@
       {
        "id": "ousmane-dembele",
        "name": "عثمان ديمبيلي",
-       "name_en": "Ousmane Dembele",
+       "name_en": "Ousmane Dembélé",
        "pos": "هجوم",
        "age": 28,
        "nat": "فرنسا",
        "shirt": 10,
-       "rating": 92,
+       "rating": 91,
        "value": 120000,
        "salary": 10200
       },
@@ -2873,7 +2873,7 @@
        "id": "maghnes-akliouche",
        "name": "ماغنيس أكليوش",
        "name_en": "Maghnes Akliouche",
-       "pos": "وسط",
+       "pos": "هجوم",
        "age": 23,
        "nat": "فرنسا",
        "shirt": 11,
@@ -2903,7 +2903,7 @@
        "age": 25,
        "nat": "كندا",
        "shirt": 9,
-       "rating": 85,
+       "rating": 84,
        "value": 60000,
        "salary": 5100
       }
@@ -2929,7 +2929,7 @@
        "age": 22,
        "nat": "فرنسا",
        "shirt": 18,
-       "rating": 85,
+       "rating": 86,
        "value": 70000,
        "salary": 5950
       }
@@ -2949,13 +2949,13 @@
      "players": [
       {
        "id": "evann-guessand",
-       "name": "إيفان غيسان",
+       "name": "إيفان غيساند",
        "name_en": "Evann Guessand",
        "pos": "هجوم",
        "age": 24,
        "nat": "فرنسا",
        "shirt": 29,
-       "rating": 83,
+       "rating": 81,
        "value": 45000,
        "salary": 3825
       }
@@ -2977,11 +2977,11 @@
        "id": "florian-thauvin",
        "name": "فلوريان توفان",
        "name_en": "Florian Thauvin",
-       "pos": "هجوم",
+       "pos": "وسط",
        "age": 32,
        "nat": "فرنسا",
        "shirt": 10,
-       "rating": 82,
+       "rating": 83,
        "value": 20000,
        "salary": 1700
       }
@@ -3007,7 +3007,7 @@
        "age": 23,
        "nat": "فرنسا",
        "shirt": 9,
-       "rating": 83,
+       "rating": 81,
        "value": 50000,
        "salary": 4250
       }
@@ -3029,24 +3029,24 @@
       {
        "id": "emanuel-emegha",
        "name": "إيمانويل إميغا",
-       "name_en": "Emanuel Emegha",
+       "name_en": "Emmanuel Emegha",
        "pos": "هجوم",
        "age": 23,
        "nat": "هولندا",
        "shirt": 10,
-       "rating": 82,
+       "rating": 81,
        "value": 40000,
        "salary": 3400
       },
       {
        "id": "joaquin-panichelli",
        "name": "خواكين بانيتشيلي",
-       "name_en": "Joaquin Panichelli",
+       "name_en": "Joaquín Panichelli",
        "pos": "هجوم",
        "age": 24,
        "nat": "الأرجنتين",
        "shirt": 9,
-       "rating": 79,
+       "rating": 80,
        "value": 25000,
        "salary": 2125
       }
@@ -3068,7 +3068,7 @@
        "id": "yann-gboho",
        "name": "يان غبوهو",
        "name_en": "Yann Gboho",
-       "pos": "وسط",
+       "pos": "هجوم",
        "age": 25,
        "nat": "فرنسا",
        "shirt": 10,
@@ -3084,7 +3084,7 @@
        "age": 24,
        "nat": "إنجلترا",
        "shirt": 4,
-       "rating": 78,
+       "rating": 79,
        "value": 20000,
        "salary": 1700
       }
@@ -3122,7 +3122,7 @@
        "age": 30,
        "nat": "فرنسا",
        "shirt": 10,
-       "rating": 78,
+       "rating": 79,
        "value": 10000,
        "salary": 850
       }
@@ -3144,7 +3144,7 @@
        "id": "ilan-kebbal",
        "name": "إيلان كبال",
        "name_en": "Ilan Kebbal",
-       "pos": "وسط",
+       "pos": "هجوم",
        "age": 28,
        "nat": "الجزائر",
        "shirt": 10,
@@ -3154,13 +3154,13 @@
       },
       {
        "id": "willem-geubbels",
-       "name": "فيليم غويبلز",
+       "name": "فيليم غوبلز",
        "name_en": "Willem Geubbels",
        "pos": "هجوم",
        "age": 25,
        "nat": "سويسرا",
        "shirt": 9,
-       "rating": 76,
+       "rating": 75,
        "value": 12000,
        "salary": 1020
       }
@@ -3186,19 +3186,19 @@
        "age": 27,
        "nat": "مالي",
        "shirt": 11,
-       "rating": 77,
+       "rating": 79,
        "value": 12000,
        "salary": 1020
       },
       {
        "id": "kevin-danois",
        "name": "كيفن دانوا",
-       "name_en": "Kevin Danois",
+       "name_en": "Kévin Danois",
        "pos": "وسط",
        "age": 22,
        "nat": "فرنسا",
        "shirt": 27,
-       "rating": 75,
+       "rating": 76,
        "value": 10000,
        "salary": 850
       }
@@ -3230,13 +3230,13 @@
       },
       {
        "id": "pablo-pagis",
-       "name": "بابلو باغيس",
+       "name": "بابلو باجيس",
        "name_en": "Pablo Pagis",
        "pos": "وسط",
        "age": 23,
        "nat": "فرنسا",
        "shirt": 10,
-       "rating": 76,
+       "rating": 78,
        "value": 15000,
        "salary": 1275
       }
@@ -3262,7 +3262,7 @@
        "age": 27,
        "nat": "الجزائر",
        "shirt": 10,
-       "rating": 77,
+       "rating": 78,
        "value": 12000,
        "salary": 1020
       },
@@ -3274,7 +3274,7 @@
        "age": 24,
        "nat": "فرنسا",
        "shirt": 8,
-       "rating": 74,
+       "rating": 75,
        "value": 6000,
        "salary": 510
       }
@@ -3295,12 +3295,12 @@
       {
        "id": "issa-soumare",
        "name": "عيسى سوماري",
-       "name_en": "Issa Soumare",
+       "name_en": "Issa Soumaré",
        "pos": "هجوم",
        "age": 26,
        "nat": "السنغال",
        "shirt": 45,
-       "rating": 76,
+       "rating": 77,
        "value": 10000,
        "salary": 850
       },
@@ -3312,7 +3312,7 @@
        "age": 25,
        "nat": "السنغال",
        "shirt": 19,
-       "rating": 74,
+       "rating": 75,
        "value": 6000,
        "salary": 510
       }
@@ -3332,7 +3332,7 @@
      "players": [
       {
        "id": "tawfik-bentayeb",
-       "name": "توفيق بنطيب",
+       "name": "توفيق بن الطيب",
        "name_en": "Tawfik Bentayeb",
        "pos": "هجوم",
        "age": 24,
@@ -3370,13 +3370,13 @@
      "players": [
       {
        "id": "antoine-rabillard",
-       "name": "أنطوان رابييار",
+       "name": "أنطوان رابيار",
        "name_en": "Antoine Rabillard",
        "pos": "هجوم",
        "age": 30,
        "nat": "فرنسا",
        "shirt": 9,
-       "rating": 73,
+       "rating": 72,
        "value": 3000,
        "salary": 255
       },
@@ -3388,7 +3388,7 @@
        "age": 31,
        "nat": "غانا",
        "shirt": 8,
-       "rating": 72,
+       "rating": 71,
        "value": 2000,
        "salary": 170
       }
