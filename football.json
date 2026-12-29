@@ -1,0 +1,1433 @@
+{
+ "data_version": 2,
+ "leagues": [
+  {
+   "name": "الدوري الإنجليزي",
+   "country": "إنجلترا",
+   "code": "EN",
+   "clubs": [
+    {
+     "id": "manchester-city",
+     "name": "مانشستر سيتي",
+     "name_en": "Manchester City",
+     "strength": 92,
+     "budget": 400000,
+     "stadium": "الاتحاد",
+     "capacity": 53400,
+     "color1": "#6CABDD",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "erling-haaland",
+       "name": "إيرلينغ هالاند",
+       "name_en": "Erling Haaland",
+       "pos": "هجوم",
+       "age": 25,
+       "nat": "النرويج",
+       "shirt": 9,
+       "rating": 93,
+       "value": 180000,
+       "salary": 15300
+      },
+      {
+       "id": "phil-foden",
+       "name": "فيل فودن",
+       "name_en": "Phil Foden",
+       "pos": "وسط",
+       "age": 25,
+       "nat": "إنجلترا",
+       "shirt": 47,
+       "rating": 88,
+       "value": 130000,
+       "salary": 11050
+      },
+      {
+       "id": "rodri",
+       "name": "رودري",
+       "name_en": "Rodri",
+       "pos": "وسط",
+       "age": 29,
+       "nat": "إسبانيا",
+       "shirt": 16,
+       "rating": 91,
+       "value": 110000,
+       "salary": 9350
+      }
+     ]
+    },
+    {
+     "id": "arsenal",
+     "name": "آرسنال",
+     "name_en": "Arsenal",
+     "strength": 90,
+     "budget": 300000,
+     "stadium": "الإمارات",
+     "capacity": 60704,
+     "color1": "#EF0107",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "bukayo-saka",
+       "name": "بوكايو ساكا",
+       "name_en": "Bukayo Saka",
+       "pos": "هجوم",
+       "age": 24,
+       "nat": "إنجلترا",
+       "shirt": 7,
+       "rating": 89,
+       "value": 140000,
+       "salary": 11900
+      },
+      {
+       "id": "martin-odegaard",
+       "name": "مارتن أوديغارد",
+       "name_en": "Martin Odegaard",
+       "pos": "وسط",
+       "age": 27,
+       "nat": "النرويج",
+       "shirt": 8,
+       "rating": 89,
+       "value": 110000,
+       "salary": 9350
+      },
+      {
+       "id": "william-saliba",
+       "name": "ويليام ساليبا",
+       "name_en": "William Saliba",
+       "pos": "دفاع",
+       "age": 24,
+       "nat": "فرنسا",
+       "shirt": 2,
+       "rating": 88,
+       "value": 90000,
+       "salary": 7650
+      }
+     ]
+    },
+    {
+     "id": "liverpool",
+     "name": "ليفربول",
+     "name_en": "Liverpool",
+     "strength": 90,
+     "budget": 280000,
+     "stadium": "أنفيلد",
+     "capacity": 60725,
+     "color1": "#C8102E",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "mohamed-salah",
+       "name": "محمد صلاح",
+       "name_en": "Mohamed Salah",
+       "pos": "هجوم",
+       "age": 33,
+       "nat": "مصر",
+       "shirt": 11,
+       "rating": 91,
+       "value": 50000,
+       "salary": 4250
+      },
+      {
+       "id": "virgil-van-dijk",
+       "name": "فيرجيل فان دايك",
+       "name_en": "Virgil van Dijk",
+       "pos": "دفاع",
+       "age": 34,
+       "nat": "هولندا",
+       "shirt": 4,
+       "rating": 89,
+       "value": 35000,
+       "salary": 2975
+      },
+      {
+       "id": "alisson-becker",
+       "name": "أليسون بيكر",
+       "name_en": "Alisson Becker",
+       "pos": "حارس",
+       "age": 33,
+       "nat": "البرازيل",
+       "shirt": 1,
+       "rating": 90,
+       "value": 30000,
+       "salary": 2550
+      }
+     ]
+    },
+    {
+     "id": "chelsea",
+     "name": "تشيلسي",
+     "name_en": "Chelsea",
+     "strength": 86,
+     "budget": 260000,
+     "stadium": "ستامفورد بريدج",
+     "capacity": 40341,
+     "color1": "#034694",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "cole-palmer",
+       "name": "كول بالمر",
+       "name_en": "Cole Palmer",
+       "pos": "وسط",
+       "age": 23,
+       "nat": "إنجلترا",
+       "shirt": 20,
+       "rating": 88,
+       "value": 110000,
+       "salary": 9350
+      }
+     ]
+    },
+    {
+     "id": "manchester-united",
+     "name": "مانشستر يونايتد",
+     "name_en": "Manchester United",
+     "strength": 85,
+     "budget": 250000,
+     "stadium": "أولد ترافورد",
+     "capacity": 74310,
+     "color1": "#DA291C",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "bruno-fernandes",
+       "name": "برونو فيرنانديز",
+       "name_en": "Bruno Fernandes",
+       "pos": "وسط",
+       "age": 31,
+       "nat": "البرتغال",
+       "shirt": 8,
+       "rating": 88,
+       "value": 60000,
+       "salary": 5100
+      }
+     ]
+    },
+    {
+     "id": "tottenham-hotspur",
+     "name": "توتنهام",
+     "name_en": "Tottenham Hotspur",
+     "strength": 84,
+     "budget": 200000,
+     "stadium": "توتنهام هوتسبير",
+     "capacity": 62850,
+     "color1": "#132257",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "son-heung-min",
+       "name": "سون هيونغ مين",
+       "name_en": "Son Heung-min",
+       "pos": "هجوم",
+       "age": 33,
+       "nat": "كوريا الجنوبية",
+       "shirt": 7,
+       "rating": 87,
+       "value": 40000,
+       "salary": 3400
+      }
+     ]
+    },
+    {
+     "id": "newcastle-united",
+     "name": "نيوكاسل يونايتد",
+     "name_en": "Newcastle United",
+     "strength": 84,
+     "budget": 220000,
+     "stadium": "سانت جيمس بارك",
+     "capacity": 52305,
+     "color1": "#241F20",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "alexander-isak",
+       "name": "ألكسندر إيساك",
+       "name_en": "Alexander Isak",
+       "pos": "هجوم",
+       "age": 26,
+       "nat": "السويد",
+       "shirt": 14,
+       "rating": 89,
+       "value": 120000,
+       "salary": 10200
+      }
+     ]
+    },
+    {
+     "id": "aston-villa",
+     "name": "أستون فيلا",
+     "name_en": "Aston Villa",
+     "strength": 83,
+     "budget": 160000,
+     "stadium": "فيلا بارك",
+     "capacity": 42657,
+     "color1": "#670E36",
+     "color2": "#95BFE5",
+     "players": [
+      {
+       "id": "ollie-watkins",
+       "name": "أولي واتكينز",
+       "name_en": "Ollie Watkins",
+       "pos": "هجوم",
+       "age": 30,
+       "nat": "إنجلترا",
+       "shirt": 11,
+       "rating": 85,
+       "value": 50000,
+       "salary": 4250
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "الدوري الإسباني",
+   "country": "إسبانيا",
+   "code": "ES",
+   "clubs": [
+    {
+     "id": "real-madrid",
+     "name": "ريال مدريد",
+     "name_en": "Real Madrid",
+     "strength": 93,
+     "budget": 450000,
+     "stadium": "سانتياغو برنابيو",
+     "capacity": 81044,
+     "color1": "#FFFFFF",
+     "color2": "#FEBE10",
+     "players": [
+      {
+       "id": "kylian-mbappe",
+       "name": "كيليان مبابي",
+       "name_en": "Kylian Mbappe",
+       "pos": "هجوم",
+       "age": 27,
+       "nat": "فرنسا",
+       "shirt": 10,
+       "rating": 94,
+       "value": 200000,
+       "salary": 17000
+      },
+      {
+       "id": "vinicius-junior",
+       "name": "فينيسيوس جونيور",
+       "name_en": "Vinicius Junior",
+       "pos": "هجوم",
+       "age": 25,
+       "nat": "البرازيل",
+       "shirt": 7,
+       "rating": 92,
+       "value": 170000,
+       "salary": 14450
+      },
+      {
+       "id": "jude-bellingham",
+       "name": "جود بيلينغهام",
+       "name_en": "Jude Bellingham",
+       "pos": "وسط",
+       "age": 22,
+       "nat": "إنجلترا",
+       "shirt": 5,
+       "rating": 92,
+       "value": 180000,
+       "salary": 15300
+      }
+     ]
+    },
+    {
+     "id": "barcelona",
+     "name": "برشلونة",
+     "name_en": "FC Barcelona",
+     "strength": 92,
+     "budget": 350000,
+     "stadium": "كامب نو",
+     "capacity": 99354,
+     "color1": "#A50044",
+     "color2": "#004D98",
+     "players": [
+      {
+       "id": "lamine-yamal",
+       "name": "لامين يامال",
+       "name_en": "Lamine Yamal",
+       "pos": "هجوم",
+       "age": 18,
+       "nat": "إسبانيا",
+       "shirt": 10,
+       "rating": 92,
+       "value": 200000,
+       "salary": 17000
+      },
+      {
+       "id": "pedri",
+       "name": "بيدري",
+       "name_en": "Pedri",
+       "pos": "وسط",
+       "age": 23,
+       "nat": "إسبانيا",
+       "shirt": 8,
+       "rating": 90,
+       "value": 140000,
+       "salary": 11900
+      },
+      {
+       "id": "robert-lewandowski",
+       "name": "روبرت ليفاندوفسكي",
+       "name_en": "Robert Lewandowski",
+       "pos": "هجوم",
+       "age": 37,
+       "nat": "بولندا",
+       "shirt": 9,
+       "rating": 88,
+       "value": 15000,
+       "salary": 1275
+      }
+     ]
+    },
+    {
+     "id": "atletico-madrid",
+     "name": "أتلتيكو مدريد",
+     "name_en": "Atletico Madrid",
+     "strength": 87,
+     "budget": 200000,
+     "stadium": "واندا متروبوليتانو",
+     "capacity": 70460,
+     "color1": "#CB3524",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "julian-alvarez",
+       "name": "خوليان ألفاريز",
+       "name_en": "Julian Alvarez",
+       "pos": "هجوم",
+       "age": 25,
+       "nat": "الأرجنتين",
+       "shirt": 19,
+       "rating": 89,
+       "value": 110000,
+       "salary": 9350
+      }
+     ]
+    },
+    {
+     "id": "athletic-bilbao",
+     "name": "أتلتيك بلباو",
+     "name_en": "Athletic Bilbao",
+     "strength": 83,
+     "budget": 120000,
+     "stadium": "سان ماميس",
+     "capacity": 53289,
+     "color1": "#EE2523",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "nico-williams",
+       "name": "نيكو ويليامز",
+       "name_en": "Nico Williams",
+       "pos": "هجوم",
+       "age": 23,
+       "nat": "إسبانيا",
+       "shirt": 10,
+       "rating": 86,
+       "value": 80000,
+       "salary": 6800
+      }
+     ]
+    },
+    {
+     "id": "real-sociedad",
+     "name": "ريال سوسيداد",
+     "name_en": "Real Sociedad",
+     "strength": 82,
+     "budget": 110000,
+     "stadium": "أنويتا",
+     "capacity": 39500,
+     "color1": "#0067B1",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "mikel-oyarzabal",
+       "name": "ميكيل أويارزابال",
+       "name_en": "Mikel Oyarzabal",
+       "pos": "هجوم",
+       "age": 28,
+       "nat": "إسبانيا",
+       "shirt": 10,
+       "rating": 84,
+       "value": 40000,
+       "salary": 3400
+      }
+     ]
+    },
+    {
+     "id": "villarreal",
+     "name": "فياريال",
+     "name_en": "Villarreal",
+     "strength": 82,
+     "budget": 100000,
+     "stadium": "لا سيراميكا",
+     "capacity": 23500,
+     "color1": "#FFE667",
+     "color2": "#005187",
+     "players": [
+      {
+       "id": "ayoze-perez",
+       "name": "أيوزي بيريز",
+       "name_en": "Ayoze Perez",
+       "pos": "هجوم",
+       "age": 32,
+       "nat": "إسبانيا",
+       "shirt": 22,
+       "rating": 82,
+       "value": 20000,
+       "salary": 1700
+      }
+     ]
+    },
+    {
+     "id": "real-betis",
+     "name": "ريال بيتيس",
+     "name_en": "Real Betis",
+     "strength": 81,
+     "budget": 90000,
+     "stadium": "بينيتو فيامارين",
+     "capacity": 60721,
+     "color1": "#00954C",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "isco",
+       "name": "إيسكو",
+       "name_en": "Isco",
+       "pos": "وسط",
+       "age": 33,
+       "nat": "إسبانيا",
+       "shirt": 22,
+       "rating": 84,
+       "value": 25000,
+       "salary": 2125
+      }
+     ]
+    },
+    {
+     "id": "sevilla",
+     "name": "إشبيلية",
+     "name_en": "Sevilla",
+     "strength": 80,
+     "budget": 90000,
+     "stadium": "رامون سانشيز بيثخوان",
+     "capacity": 43883,
+     "color1": "#F43333",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "dodi-lukebakio",
+       "name": "دودي لوكيباكيو",
+       "name_en": "Dodi Lukebakio",
+       "pos": "هجوم",
+       "age": 28,
+       "nat": "بلجيكا",
+       "shirt": 11,
+       "rating": 83,
+       "value": 30000,
+       "salary": 2550
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "الدوري الإيطالي",
+   "country": "إيطاليا",
+   "code": "IT",
+   "clubs": [
+    {
+     "id": "inter-milan",
+     "name": "إنتر ميلان",
+     "name_en": "Inter Milan",
+     "strength": 89,
+     "budget": 220000,
+     "stadium": "سان سيرو",
+     "capacity": 75923,
+     "color1": "#0068A8",
+     "color2": "#000000",
+     "players": [
+      {
+       "id": "lautaro-martinez",
+       "name": "لاوتارو مارتينيز",
+       "name_en": "Lautaro Martinez",
+       "pos": "هجوم",
+       "age": 28,
+       "nat": "الأرجنتين",
+       "shirt": 10,
+       "rating": 90,
+       "value": 110000,
+       "salary": 9350
+      },
+      {
+       "id": "nicolo-barella",
+       "name": "نيكولو باريلا",
+       "name_en": "Nicolo Barella",
+       "pos": "وسط",
+       "age": 28,
+       "nat": "إيطاليا",
+       "shirt": 23,
+       "rating": 88,
+       "value": 80000,
+       "salary": 6800
+      }
+     ]
+    },
+    {
+     "id": "napoli",
+     "name": "نابولي",
+     "name_en": "Napoli",
+     "strength": 87,
+     "budget": 180000,
+     "stadium": "دييغو أرماندو مارادونا",
+     "capacity": 54726,
+     "color1": "#12A0D7",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "khvicha-kvaratskhelia",
+       "name": "خفيتشا كفاراتسخيليا",
+       "name_en": "Khvicha Kvaratskhelia",
+       "pos": "هجوم",
+       "age": 24,
+       "nat": "جورجيا",
+       "shirt": 7,
+       "rating": 88,
+       "value": 90000,
+       "salary": 7650
+      }
+     ]
+    },
+    {
+     "id": "juventus",
+     "name": "يوفنتوس",
+     "name_en": "Juventus",
+     "strength": 86,
+     "budget": 200000,
+     "stadium": "أليانز ستاديوم",
+     "capacity": 41507,
+     "color1": "#000000",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "dusan-vlahovic",
+       "name": "دوشان فلاهوفيتش",
+       "name_en": "Dusan Vlahovic",
+       "pos": "هجوم",
+       "age": 25,
+       "nat": "صربيا",
+       "shirt": 9,
+       "rating": 86,
+       "value": 70000,
+       "salary": 5950
+      }
+     ]
+    },
+    {
+     "id": "ac-milan",
+     "name": "ميلان",
+     "name_en": "AC Milan",
+     "strength": 86,
+     "budget": 190000,
+     "stadium": "سان سيرو",
+     "capacity": 75923,
+     "color1": "#FB090B",
+     "color2": "#000000",
+     "players": [
+      {
+       "id": "rafael-leao",
+       "name": "رافائيل لياو",
+       "name_en": "Rafael Leao",
+       "pos": "هجوم",
+       "age": 26,
+       "nat": "البرتغال",
+       "shirt": 10,
+       "rating": 88,
+       "value": 90000,
+       "salary": 7650
+      }
+     ]
+    },
+    {
+     "id": "atalanta",
+     "name": "أتالانتا",
+     "name_en": "Atalanta",
+     "strength": 84,
+     "budget": 120000,
+     "stadium": "جيويس ستاديوم",
+     "capacity": 24950,
+     "color1": "#1E71B8",
+     "color2": "#000000",
+     "players": [
+      {
+       "id": "ademola-lookman",
+       "name": "أديمولا لوكمان",
+       "name_en": "Ademola Lookman",
+       "pos": "هجوم",
+       "age": 28,
+       "nat": "نيجيريا",
+       "shirt": 11,
+       "rating": 86,
+       "value": 60000,
+       "salary": 5100
+      }
+     ]
+    },
+    {
+     "id": "roma",
+     "name": "روما",
+     "name_en": "AS Roma",
+     "strength": 83,
+     "budget": 130000,
+     "stadium": "الأولمبيكو",
+     "capacity": 70634,
+     "color1": "#8E1F2F",
+     "color2": "#F0BC42",
+     "players": [
+      {
+       "id": "paulo-dybala",
+       "name": "باولو ديبالا",
+       "name_en": "Paulo Dybala",
+       "pos": "هجوم",
+       "age": 32,
+       "nat": "الأرجنتين",
+       "shirt": 21,
+       "rating": 86,
+       "value": 35000,
+       "salary": 2975
+      }
+     ]
+    },
+    {
+     "id": "lazio",
+     "name": "لاتسيو",
+     "name_en": "Lazio",
+     "strength": 82,
+     "budget": 110000,
+     "stadium": "الأولمبيكو",
+     "capacity": 70634,
+     "color1": "#87D8F7",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "mattia-zaccagni",
+       "name": "ماتيا زاكاني",
+       "name_en": "Mattia Zaccagni",
+       "pos": "هجوم",
+       "age": 30,
+       "nat": "إيطاليا",
+       "shirt": 10,
+       "rating": 83,
+       "value": 30000,
+       "salary": 2550
+      }
+     ]
+    },
+    {
+     "id": "bologna",
+     "name": "بولونيا",
+     "name_en": "Bologna",
+     "strength": 81,
+     "budget": 90000,
+     "stadium": "ريناتو دالارا",
+     "capacity": 38279,
+     "color1": "#1A2F48",
+     "color2": "#A21C26",
+     "players": [
+      {
+       "id": "riccardo-orsolini",
+       "name": "ريكاردو أورسوليني",
+       "name_en": "Riccardo Orsolini",
+       "pos": "هجوم",
+       "age": 28,
+       "nat": "إيطاليا",
+       "shirt": 7,
+       "rating": 83,
+       "value": 35000,
+       "salary": 2975
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "الدوري الألماني",
+   "country": "ألمانيا",
+   "code": "DE",
+   "clubs": [
+    {
+     "id": "bayern-munich",
+     "name": "بايرن ميونخ",
+     "name_en": "Bayern Munich",
+     "strength": 92,
+     "budget": 350000,
+     "stadium": "أليانز أرينا",
+     "capacity": 75024,
+     "color1": "#DC052D",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "harry-kane",
+       "name": "هاري كين",
+       "name_en": "Harry Kane",
+       "pos": "هجوم",
+       "age": 32,
+       "nat": "إنجلترا",
+       "shirt": 9,
+       "rating": 93,
+       "value": 90000,
+       "salary": 7650
+      },
+      {
+       "id": "jamal-musiala",
+       "name": "جمال موسيالا",
+       "name_en": "Jamal Musiala",
+       "pos": "وسط",
+       "age": 22,
+       "nat": "ألمانيا",
+       "shirt": 10,
+       "rating": 91,
+       "value": 140000,
+       "salary": 11900
+      },
+      {
+       "id": "joshua-kimmich",
+       "name": "جوشوا كيميش",
+       "name_en": "Joshua Kimmich",
+       "pos": "وسط",
+       "age": 30,
+       "nat": "ألمانيا",
+       "shirt": 6,
+       "rating": 88,
+       "value": 50000,
+       "salary": 4250
+      }
+     ]
+    },
+    {
+     "id": "bayer-leverkusen",
+     "name": "باير ليفركوزن",
+     "name_en": "Bayer Leverkusen",
+     "strength": 88,
+     "budget": 180000,
+     "stadium": "باي أرينا",
+     "capacity": 30210,
+     "color1": "#E32221",
+     "color2": "#000000",
+     "players": [
+      {
+       "id": "florian-wirtz",
+       "name": "فلوريان فيرتز",
+       "name_en": "Florian Wirtz",
+       "pos": "وسط",
+       "age": 22,
+       "nat": "ألمانيا",
+       "shirt": 10,
+       "rating": 90,
+       "value": 140000,
+       "salary": 11900
+      }
+     ]
+    },
+    {
+     "id": "borussia-dortmund",
+     "name": "بوروسيا دورتموند",
+     "name_en": "Borussia Dortmund",
+     "strength": 87,
+     "budget": 200000,
+     "stadium": "سيغنال إيدونا بارك",
+     "capacity": 81365,
+     "color1": "#FDE100",
+     "color2": "#000000",
+     "players": [
+      {
+       "id": "serhou-guirassy",
+       "name": "سيرهو غيراسي",
+       "name_en": "Serhou Guirassy",
+       "pos": "هجوم",
+       "age": 29,
+       "nat": "غينيا",
+       "shirt": 9,
+       "rating": 87,
+       "value": 60000,
+       "salary": 5100
+      }
+     ]
+    },
+    {
+     "id": "rb-leipzig",
+     "name": "لايبزيغ",
+     "name_en": "RB Leipzig",
+     "strength": 85,
+     "budget": 160000,
+     "stadium": "ريد بول أرينا",
+     "capacity": 47069,
+     "color1": "#DD001F",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "benjamin-sesko",
+       "name": "بنيامين سيسكو",
+       "name_en": "Benjamin Sesko",
+       "pos": "هجوم",
+       "age": 22,
+       "nat": "سلوفينيا",
+       "shirt": 30,
+       "rating": 85,
+       "value": 80000,
+       "salary": 6800
+      }
+     ]
+    },
+    {
+     "id": "stuttgart",
+     "name": "شتوتغارت",
+     "name_en": "VfB Stuttgart",
+     "strength": 84,
+     "budget": 120000,
+     "stadium": "إم إتش بي أرينا",
+     "capacity": 60449,
+     "color1": "#E32219",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "deniz-undav",
+       "name": "دينيز أونداف",
+       "name_en": "Deniz Undav",
+       "pos": "هجوم",
+       "age": 29,
+       "nat": "ألمانيا",
+       "shirt": 26,
+       "rating": 84,
+       "value": 40000,
+       "salary": 3400
+      }
+     ]
+    },
+    {
+     "id": "eintracht-frankfurt",
+     "name": "آينتراخت فرانكفورت",
+     "name_en": "Eintracht Frankfurt",
+     "strength": 82,
+     "budget": 110000,
+     "stadium": "دويتشه بانك بارك",
+     "capacity": 58000,
+     "color1": "#E1000F",
+     "color2": "#000000",
+     "players": [
+      {
+       "id": "omar-marmoush",
+       "name": "عمر مرموش",
+       "name_en": "Omar Marmoush",
+       "pos": "هجوم",
+       "age": 26,
+       "nat": "مصر",
+       "shirt": 7,
+       "rating": 86,
+       "value": 70000,
+       "salary": 5950
+      }
+     ]
+    },
+    {
+     "id": "wolfsburg",
+     "name": "فولفسبورغ",
+     "name_en": "VfL Wolfsburg",
+     "strength": 80,
+     "budget": 90000,
+     "stadium": "فولكس فاغن أرينا",
+     "capacity": 30000,
+     "color1": "#65B32E",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "mohamed-amoura",
+       "name": "محمد الأمين عمورة",
+       "name_en": "Mohamed Amoura",
+       "pos": "هجوم",
+       "age": 25,
+       "nat": "الجزائر",
+       "shirt": 9,
+       "rating": 83,
+       "value": 45000,
+       "salary": 3825
+      }
+     ]
+    },
+    {
+     "id": "borussia-monchengladbach",
+     "name": "بوروسيا مونشنغلادباخ",
+     "name_en": "Borussia Monchengladbach",
+     "strength": 79,
+     "budget": 80000,
+     "stadium": "بوروسيا بارك",
+     "capacity": 54057,
+     "color1": "#000000",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "tim-kleindienst",
+       "name": "تيم كلايندينست",
+       "name_en": "Tim Kleindienst",
+       "pos": "هجوم",
+       "age": 30,
+       "nat": "ألمانيا",
+       "shirt": 11,
+       "rating": 82,
+       "value": 25000,
+       "salary": 2125
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "الدوري الفرنسي",
+   "country": "فرنسا",
+   "code": "FR",
+   "clubs": [
+    {
+     "id": "paris-saint-germain",
+     "name": "باريس سان جيرمان",
+     "name_en": "Paris Saint-Germain",
+     "strength": 92,
+     "budget": 450000,
+     "stadium": "بارك دي برانس",
+     "capacity": 47929,
+     "color1": "#004170",
+     "color2": "#DA291C",
+     "players": [
+      {
+       "id": "ousmane-dembele",
+       "name": "عثمان ديمبيلي",
+       "name_en": "Ousmane Dembele",
+       "pos": "هجوم",
+       "age": 28,
+       "nat": "فرنسا",
+       "shirt": 10,
+       "rating": 92,
+       "value": 120000,
+       "salary": 10200
+      },
+      {
+       "id": "vitinha",
+       "name": "فيتينيا",
+       "name_en": "Vitinha",
+       "pos": "وسط",
+       "age": 25,
+       "nat": "البرتغال",
+       "shirt": 17,
+       "rating": 90,
+       "value": 110000,
+       "salary": 9350
+      },
+      {
+       "id": "achraf-hakimi",
+       "name": "أشرف حكيمي",
+       "name_en": "Achraf Hakimi",
+       "pos": "دفاع",
+       "age": 27,
+       "nat": "المغرب",
+       "shirt": 2,
+       "rating": 90,
+       "value": 90000,
+       "salary": 7650
+      }
+     ]
+    },
+    {
+     "id": "marseille",
+     "name": "مارسيليا",
+     "name_en": "Olympique Marseille",
+     "strength": 84,
+     "budget": 140000,
+     "stadium": "فيلودروم",
+     "capacity": 67394,
+     "color1": "#2FAEE0",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "mason-greenwood",
+       "name": "ماسون غرينوود",
+       "name_en": "Mason Greenwood",
+       "pos": "هجوم",
+       "age": 24,
+       "nat": "إنجلترا",
+       "shirt": 10,
+       "rating": 86,
+       "value": 70000,
+       "salary": 5950
+      }
+     ]
+    },
+    {
+     "id": "monaco",
+     "name": "موناكو",
+     "name_en": "AS Monaco",
+     "strength": 84,
+     "budget": 150000,
+     "stadium": "لويس الثاني",
+     "capacity": 18523,
+     "color1": "#E63312",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "maghnes-akliouche",
+       "name": "ماغنيس أكليوش",
+       "name_en": "Maghnes Akliouche",
+       "pos": "وسط",
+       "age": 23,
+       "nat": "فرنسا",
+       "shirt": 11,
+       "rating": 84,
+       "value": 60000,
+       "salary": 5100
+      }
+     ]
+    },
+    {
+     "id": "lille",
+     "name": "ليل",
+     "name_en": "Lille OSC",
+     "strength": 83,
+     "budget": 110000,
+     "stadium": "بيير موروا",
+     "capacity": 50186,
+     "color1": "#E01E13",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "jonathan-david",
+       "name": "جوناثان ديفيد",
+       "name_en": "Jonathan David",
+       "pos": "هجوم",
+       "age": 25,
+       "nat": "كندا",
+       "shirt": 9,
+       "rating": 85,
+       "value": 60000,
+       "salary": 5100
+      }
+     ]
+    },
+    {
+     "id": "lyon",
+     "name": "ليون",
+     "name_en": "Olympique Lyon",
+     "strength": 82,
+     "budget": 110000,
+     "stadium": "غروباما ستاديوم",
+     "capacity": 59186,
+     "color1": "#DA0012",
+     "color2": "#1B2A6B",
+     "players": [
+      {
+       "id": "rayan-cherki",
+       "name": "رايان شرقي",
+       "name_en": "Rayan Cherki",
+       "pos": "وسط",
+       "age": 22,
+       "nat": "فرنسا",
+       "shirt": 18,
+       "rating": 85,
+       "value": 70000,
+       "salary": 5950
+      }
+     ]
+    },
+    {
+     "id": "nice",
+     "name": "نيس",
+     "name_en": "OGC Nice",
+     "strength": 80,
+     "budget": 80000,
+     "stadium": "أليانز ريفييرا",
+     "capacity": 36178,
+     "color1": "#000000",
+     "color2": "#E63312",
+     "players": [
+      {
+       "id": "evann-guessand",
+       "name": "إيفان غيسان",
+       "name_en": "Evann Guessand",
+       "pos": "هجوم",
+       "age": 24,
+       "nat": "فرنسا",
+       "shirt": 29,
+       "rating": 83,
+       "value": 45000,
+       "salary": 3825
+      }
+     ]
+    },
+    {
+     "id": "lens",
+     "name": "لانس",
+     "name_en": "RC Lens",
+     "strength": 80,
+     "budget": 70000,
+     "stadium": "بوليرت ديليليس",
+     "capacity": 38223,
+     "color1": "#FFF200",
+     "color2": "#E63312",
+     "players": [
+      {
+       "id": "florian-thauvin",
+       "name": "فلوريان توفان",
+       "name_en": "Florian Thauvin",
+       "pos": "هجوم",
+       "age": 32,
+       "nat": "فرنسا",
+       "shirt": 10,
+       "rating": 82,
+       "value": 20000,
+       "salary": 1700
+      }
+     ]
+    },
+    {
+     "id": "rennes",
+     "name": "رين",
+     "name_en": "Stade Rennais",
+     "strength": 79,
+     "budget": 70000,
+     "stadium": "روهازون بارك",
+     "capacity": 29778,
+     "color1": "#E63312",
+     "color2": "#000000",
+     "players": [
+      {
+       "id": "arnaud-kalimuendo",
+       "name": "أرنو كاليمويندو",
+       "name_en": "Arnaud Kalimuendo",
+       "pos": "هجوم",
+       "age": 23,
+       "nat": "فرنسا",
+       "shirt": 9,
+       "rating": 83,
+       "value": 50000,
+       "salary": 4250
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "الدوري العراقي",
+   "country": "العراق",
+   "code": "IQ",
+   "clubs": [
+    {
+     "id": "al-shorta",
+     "name": "الشرطة",
+     "name_en": "Al-Shorta",
+     "strength": 78,
+     "budget": 60000,
+     "stadium": "ملعب الشعب الدولي",
+     "capacity": 35728,
+     "color1": "#009444",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "aymen-hussein",
+       "name": "أيمن حسين",
+       "name_en": "Aymen Hussein",
+       "pos": "هجوم",
+       "age": 29,
+       "nat": "العراق",
+       "shirt": 18,
+       "rating": 76,
+       "value": 800,
+       "salary": 68
+      }
+     ]
+    },
+    {
+     "id": "al-quwa-al-jawiya",
+     "name": "القوة الجوية",
+     "name_en": "Al-Quwa Al-Jawiya",
+     "strength": 77,
+     "budget": 55000,
+     "stadium": "ملعب الشعب الدولي",
+     "capacity": 35728,
+     "color1": "#0057A8",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "mohanad-ali",
+       "name": "مهند علي",
+       "name_en": "Mohanad Ali",
+       "pos": "هجوم",
+       "age": 25,
+       "nat": "العراق",
+       "shirt": 10,
+       "rating": 74,
+       "value": 600,
+       "salary": 51
+      }
+     ]
+    },
+    {
+     "id": "al-zawraa",
+     "name": "الزوراء",
+     "name_en": "Al-Zawraa",
+     "strength": 76,
+     "budget": 50000,
+     "stadium": "ملعب الزوراء",
+     "capacity": 15500,
+     "color1": "#FFFFFF",
+     "color2": "#009444",
+     "players": [
+      {
+       "id": "hassan-abdulkarim",
+       "name": "حسن عبد الكريم",
+       "name_en": "Hassan Abdulkarim",
+       "pos": "وسط",
+       "age": 26,
+       "nat": "العراق",
+       "shirt": 10,
+       "rating": 73,
+       "value": 500,
+       "salary": 42
+      }
+     ]
+    },
+    {
+     "id": "al-talaba",
+     "name": "الطلبة",
+     "name_en": "Al-Talaba",
+     "strength": 73,
+     "budget": 35000,
+     "stadium": "ملعب الشعب الدولي",
+     "capacity": 35728,
+     "color1": "#0057A8",
+     "color2": "#FFD200",
+     "players": [
+      {
+       "id": "ali-yousef",
+       "name": "علي يوسف",
+       "name_en": "Ali Yousef",
+       "pos": "هجوم",
+       "age": 24,
+       "nat": "العراق",
+       "shirt": 9,
+       "rating": 71,
+       "value": 400,
+       "salary": 34
+      }
+     ]
+    },
+    {
+     "id": "erbil",
+     "name": "أربيل",
+     "name_en": "Erbil SC",
+     "strength": 72,
+     "budget": 30000,
+     "stadium": "ملعب فرانسو حريري",
+     "capacity": 25000,
+     "color1": "#FFD200",
+     "color2": "#0057A8",
+     "players": [
+      {
+       "id": "sherko-karim",
+       "name": "شيركو كريم",
+       "name_en": "Sherko Karim",
+       "pos": "وسط",
+       "age": 29,
+       "nat": "العراق",
+       "shirt": 10,
+       "rating": 72,
+       "value": 400,
+       "salary": 34
+      }
+     ]
+    },
+    {
+     "id": "duhok",
+     "name": "دهوك",
+     "name_en": "Duhok SC",
+     "strength": 71,
+     "budget": 28000,
+     "stadium": "ملعب دهوك",
+     "capacity": 22000,
+     "color1": "#FFD200",
+     "color2": "#000000",
+     "players": [
+      {
+       "id": "peter-gwargis",
+       "name": "بيتر غورغيس",
+       "name_en": "Peter Gwargis",
+       "pos": "هجوم",
+       "age": 25,
+       "nat": "العراق",
+       "shirt": 11,
+       "rating": 71,
+       "value": 400,
+       "salary": 34
+      }
+     ]
+    },
+    {
+     "id": "zakho",
+     "name": "زاخو",
+     "name_en": "Zakho SC",
+     "strength": 70,
+     "budget": 25000,
+     "stadium": "ملعب زاخو",
+     "capacity": 20000,
+     "color1": "#E63312",
+     "color2": "#FFFFFF",
+     "players": [
+      {
+       "id": "ahmed-ibrahim",
+       "name": "أحمد إبراهيم",
+       "name_en": "Ahmed Ibrahim",
+       "pos": "دفاع",
+       "age": 33,
+       "nat": "العراق",
+       "shirt": 4,
+       "rating": 70,
+       "value": 300,
+       "salary": 30
+      }
+     ]
+    },
+    {
+     "id": "naft-al-basra",
+     "name": "نفط البصرة",
+     "name_en": "Naft Al-Basra",
+     "strength": 69,
+     "budget": 22000,
+     "stadium": "ملعب البصرة الدولي",
+     "capacity": 65000,
+     "color1": "#000000",
+     "color2": "#FFD200",
+     "players": [
+      {
+       "id": "alaa-abdul-zahra",
+       "name": "علاء عبد الزهرة",
+       "name_en": "Alaa Abdul Zahra",
+       "pos": "هجوم",
+       "age": 38,
+       "nat": "العراق",
+       "shirt": 10,
+       "rating": 69,
+       "value": 200,
+       "salary": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "دوري أبطال أوروبا",
+   "country": "أوروبا",
+   "code": "EU",
+   "clubs": []
+  }
+ ]
+}
